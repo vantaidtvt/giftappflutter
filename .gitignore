@@ -1,0 +1,59 @@
+# Dart & Flutter
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-versions
+build/
+coverage/
+*.lock
+
+# Android
+android/.gradle/
+android/app/build/
+*.jks
+key.properties
+
+# iOS
+ios/Flutter/.last_build_id
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/build/
+
+# macOS
+macos/Flutter/ephemeral/
+macos/build/
+
+# Windows
+windows/Flutter/ephemeral/
+windows/build/
+
+# Web
+build/web/
+web_build/
+
+# Symbolication & Obfuscation
+app.*.symbols
+app.*.map.json
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code (tuỳ chọn: nếu bạn không muốn chia sẻ cấu hình debug cá nhân)
+.vscode/
+
+# Misc
+*.log
+*.tmp
+*.swp
+.DS_Store
+*.class
+*.pyc
+.history
+.svn/
+.atom/
