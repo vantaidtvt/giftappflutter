@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:gift_app/services/api_service.dart';
 import '../widgets/gift_form.dart';
 
 class GiftScreen extends StatelessWidget {
@@ -6,6 +7,7 @@ class GiftScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final isByUser = loginBaseInfor.queryByUserID;
     return Scaffold(
       appBar: AppBar(
         title: Row(
@@ -23,7 +25,9 @@ class GiftScreen extends StatelessWidget {
             Chip(
               label: Text(isByUser ? 'Mã nhân viên' : 'Quẹt thẻ'),
               avatar: Icon(
-                isByUser ? Icons.badge : Icons.credit_card,
+                isByUser
+                    ? Icons.supervised_user_circle_outlined
+                    : Icons.credit_card,
                 size: 18,
               ),
             ),

@@ -26,7 +26,9 @@ class ApiService {
     // final prettyJson = const JsonEncoder.withIndent('  ').convert(apiInput);
     // print(prettyJson);
 
-    final response = await http.post(uri, headers: headers, body: body);
+    final response = await http
+        .post(uri, headers: headers, body: body)
+        .timeout(const Duration(seconds: 10));
 
     if (response.statusCode == 200) {
       final json = jsonDecode(response.body);
